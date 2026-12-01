@@ -1,0 +1,18 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+tests/fixtures/
+*.local
+.DS_Store
+*.tsbuildinfo
+
+# Private local reports and design-session notes; never publish these artifacts.
+docs/VALIDATION.md
+docs/npm-audit.json
+docs/ui-review.json
+.21st/
+private-reports/
+.env
+.env.*
+!.env.example
